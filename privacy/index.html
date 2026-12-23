@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hostless Remote: privacidad / privacy</title>
+<style>body{font:17px/1.6 -apple-system,system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:2rem 1.25rem 4rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.8rem;line-height:1.2;margin-top:2.5rem}h2{font-size:1.2rem;margin-top:2rem}a{color:#c2410c}
+nav{display:flex;gap:1rem;flex-wrap:wrap}code{font-size:.9em}article+article{border-top:1px solid #d2d2d7;margin-top:3rem}
+@media(prefers-color-scheme:dark){body{color:#f5f5f7;background:#161a20}a{color:#ff8a5c}article+article{border-color:#3a3f47}}</style>
+</head>
+<body>
+<nav><a href="#es">Español</a> <a href="#en">English</a> <a href="../">Soporte / Support</a></nav>
+<article id="es" lang="es">
+<h1>Política de privacidad de Hostless Remote</h1>
+<p>Última actualización: 23 de diciembre de 2026</p>
+<p>Hostless Remote no recopila datos. El desarrollador no recibe información tuya ni de tus equipos. La app no tiene cuentas, anuncios, analítica ni servidores propios.</p>
+<h2>Qué guarda la app en tu dispositivo</h2>
+<ul>
+<li><strong>Equipos:</strong> nombre, dirección, usuario, etiquetas y opciones de cada equipo.</li>
+<li><strong>Contraseñas y frases de claves SSH:</strong> solo en el llavero de tu Mac o iPhone, si eliges guardarlas.</li>
+<li><strong>Historial:</strong> nombre del equipo, fecha y duración de cada conexión.</li>
+<li><strong>Miniaturas:</strong> una imagen reducida de la última pantalla de cada equipo.</li>
+<li><strong>Huellas SSH:</strong> para avisarte si cambia la identidad de un equipo.</li>
+<li><strong>Estado:</strong> cuándo se vio activo cada equipo por última vez.</li>
+</ul>
+<p>Al eliminar la app y su contenedor se borran estos datos, salvo las contraseñas del llavero. Puedes borrarlas al eliminar cada equipo en la app o desde el llavero.</p>
+<h2>Qué envía la app</h2>
+<p>Hostless Remote se conecta directamente a los equipos que indicas. Entre tu Mac y ese equipo viajan la imagen de la pantalla, el teclado, el ratón, el portapapeles si activas su sincronización y los archivos que copias. También usa ping y Bonjour para encontrar equipos en tu red y saber si están activos.</p>
+<p>Si configuras el acceso desde internet, la app pregunta tu IP pública al servicio <code>api.ipify.org</code>, que recibe esa IP como cualquier página web. No se envía ningún otro dato y no ocurre si no usas esa función.</p>
+<p>Si activas la sincronización, los datos de tus equipos y tus scripts se guardan en tu iCloud. El desarrollador no puede verlos. Las contraseñas, las claves y el historial no se sincronizan.</p>
+<p>La app para iPhone guarda los mismos datos en el iPhone y también usa solo su llavero para las contraseñas. Solo accede a los archivos, las fotos y los vídeos que eliges para enviar. Las descargas se guardan en su carpeta de la app Archivos.</p>
+<p>Sin el túnel SSH, la imagen y el teclado viajan sin cifrar. Usa el túnel fuera de tu red.</p>
+<h2>Permisos</h2>
+<ul>
+<li><strong>Red local:</strong> para encontrar tus equipos y conectarse a ellos.</li>
+<li><strong>Notificaciones:</strong> para avisarte cuando termina una copia larga.</li>
+<li><strong>Archivos:</strong> la app solo accede a Descargas y a los archivos y carpetas que eliges o arrastras.</li>
+</ul>
+<h2>Contacto</h2>
+<p><a href="https://github.com/victoragudo/hostless-remote/issues">https://github.com/victoragudo/hostless-remote/issues</a></p>
+</article>
+<article id="en" lang="en">
+<h1>Hostless Remote Privacy Policy</h1>
+<p>Last updated: December 23, 2026</p>
+<p>Hostless Remote does not collect data. The developer receives no information about you or your computers. The app has no accounts, ads, analytics or servers of its own.</p>
+<h2>What the app stores on your device</h2>
+<ul>
+<li><strong>Computers:</strong> the name, address, user name, tags and options of each computer.</li>
+<li><strong>Passwords and SSH key passphrases:</strong> only in the Keychain of your Mac or iPhone, if you choose to save them.</li>
+<li><strong>History:</strong> the computer name, date and duration of each connection.</li>
+<li><strong>Thumbnails:</strong> a reduced image of the last screen shown by each computer.</li>
+<li><strong>SSH fingerprints:</strong> to warn you if a computer's identity changes.</li>
+<li><strong>Status:</strong> when each computer was last seen active.</li>
+</ul>
+<p>Deleting the app and its container removes this data, except for Keychain passwords. You can remove those by deleting each computer in the app or from the Keychain.</p>
+<h2>What the app sends</h2>
+<p>Hostless Remote connects directly to the computers you specify. The screen image, keyboard and mouse input, the clipboard if you turn on syncing, and the files you copy travel between your Mac and that computer. The app also uses ping and Bonjour to find computers on your network and check whether they are active.</p>
+<p>If you set up access from the internet, the app asks the <code>api.ipify.org</code> service for your public IP address, which that service receives as any website would. No other data is sent, and this does not happen unless you use that feature.</p>
+<p>If you turn on syncing, your computers and scripts are stored in your iCloud. The developer cannot see them. Passwords, keys and history are not synced.</p>
+<p>The iPhone app stores the same data on the iPhone and also uses only its Keychain for passwords. It only accesses the files, photos and videos you choose to send. Downloads are saved in its folder in the Files app.</p>
+<p>Without the SSH tunnel, the screen image and keyboard input are not encrypted. Use the tunnel outside your own network.</p>
+<h2>Permissions</h2>
+<ul>
+<li><strong>Local network:</strong> to find your computers and connect to them.</li>
+<li><strong>Notifications:</strong> to tell you when a long copy finishes.</li>
+<li><strong>Files:</strong> the app only accesses Downloads and the files and folders you choose or drag.</li>
+</ul>
+<h2>Contact</h2>
+<p><a href="https://github.com/victoragudo/hostless-remote/issues">https://github.com/victoragudo/hostless-remote/issues</a></p>
+</article>
+</body>
+</html>
